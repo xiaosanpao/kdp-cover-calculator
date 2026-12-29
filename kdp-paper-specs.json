@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "Amazon KDP Paperback Cover Specifications",
+  "interactiveCalculator": "https://getaibooks.com/tools/kdp-cover-calculator",
+  "dpi": 300,
+  "bleedInchesPerOuterEdge": 0.125,
+  "minimumSpineTextPages": 79,
+  "paperThicknessInchesPerPage": {
+    "white": 0.002252,
+    "cream": 0.0025,
+    "standard_color": 0.002252,
+    "premium_color": 0.002347
+  },
+  "commonTrimSizesInches": [
+    { "label": "5 x 8 in", "width": 5, "height": 8 },
+    { "label": "5.5 x 8.5 in", "width": 5.5, "height": 8.5 },
+    { "label": "6 x 9 in", "width": 6, "height": 9 },
+    { "label": "7 x 10 in", "width": 7, "height": 10 },
+    { "label": "8.5 x 8.5 in (Square Coloring)", "width": 8.5, "height": 8.5 },
+    { "label": "8.5 x 11 in (Coloring / Workbook)", "width": 8.5, "height": 11 }
+  ]
+}

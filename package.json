@@ -1,0 +1,38 @@
+{
+  "name": "kdp-cover-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Amazon KDP paperback cover size, spine width (white/cream/color), outer bleed, and 300 DPI pixel canvas calculator with machine-readable JSON specs.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "bin": {
+    "kdp-cover-calculator": "./cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "cli.mjs",
+    "kdp-paper-specs.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "amazon-kdp",
+    "kdp",
+    "cover-calculator",
+    "spine-width",
+    "print-on-demand",
+    "self-publishing",
+    "coloring-book",
+    "paperback"
+  ],
+  "homepage": "https://getaibooks.com/tools/kdp-cover-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaosanpao/kdp-cover-calculator.git"
+  },
+  "license": "MIT"
+}
