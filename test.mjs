@@ -24,8 +24,10 @@ assert.equal(r3.spineWidthIn, 0.75);
 assert.equal(r3.fullWidthIn, 13);
 assert.equal(r3.fullWidthPx, 3900);
 
-// Spine text cutoff (< 79 pages)
-const r4 = calculateKdpCover({ trimWidthIn: 8.5, trimHeightIn: 8.5, pageCount: 72, paperType: "white" });
+// Spine text cutoff (KDP requires more than 79 pages, i.e. 80+ pages)
+const r4 = calculateKdpCover({ trimWidthIn: 8.5, trimHeightIn: 8.5, pageCount: 79, paperType: "white" });
 assert.equal(r4.spineTextAllowed, false);
+const r5 = calculateKdpCover({ trimWidthIn: 8.5, trimHeightIn: 8.5, pageCount: 80, paperType: "white" });
+assert.equal(r5.spineTextAllowed, true);
 
 console.log("kdp-cover-calculator: ALL TESTS PASSED");
